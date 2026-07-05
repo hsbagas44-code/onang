@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-05T08:44:57.031257Z",
+  "generated_at": "2026-07-05T09:12:17.464872Z",
   "interval_level": 0.9,
   "assumptions": {
     "future_exog": "Untuk forecast publik, indikator eksogen masa depan diasumsikan bergerak dekat observasi terakhir (flat baseline).",
